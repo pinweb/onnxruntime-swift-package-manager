@@ -1,5 +1,13 @@
 # Swift Package Manager for ONNX Runtime
 
+> **This is a mirror, not the upstream project.** `microsoft/onnxruntime-swift-package-manager`
+> was removed from GitHub in November 2026 and `download.onnxruntime.ai` stopped serving the
+> pod archives. This fork carries the same history (tag `1.24.2` = commit `b7fb7f7`, Microsoft's
+> last release) and re-hosts the two binary archives as GitHub release assets, byte-identical to
+> the originals: the SHA-256 checksums in `Package.swift` are unchanged
+> (`f7100a99…00b54` for ORT C 1.24.2, `346522d1…33e6b5` for ORT Extensions 0.13.0).
+> Tag `1.24.3` changes nothing but those two URLs. MIT licensed, as upstream.
+
 A light-weight repository for providing [Swift Package Manager (SPM)](https://www.swift.org/package-manager/) support for [ONNXRuntime](https://github.com/microsoft/onnxruntime). The ONNX Runtime native package is included as a binary dependency of the SPM package.
 
 
